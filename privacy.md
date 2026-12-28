@@ -16,7 +16,7 @@ This information is processed on your device solely to provide the app's feature
 
 ## Sharing
 
-The app has no user accounts or servers, and contains no advertising or third-party analytics. Your information leaves your device only if you export it or include it in a device backup. Backups stored in iCloud are subject to Apple's privacy policy. If you leave an optional tip, Apple processes the payment and the developer does not receive your name or payment details. If you share analytics with app developers in your iPhone settings, Apple may provide the developer with crash and usage reports that do not identify you.
+The app has no user accounts or servers, and contains no advertising or third-party analytics. Your information leaves your device only if you export it or include it in a device backup. Backups stored in iCloud are subject to Apple's privacy policy. If you share analytics with app developers in your iPhone settings, Apple may provide the developer with crash and usage reports that do not identify you.
 
 ## Bluetooth
 
